@@ -1,0 +1,6 @@
+# AgentPlat packages this default favicon directly from source without LFS hydration.
+favicon.png -filter -diff -merge -text
+
+# Public artwork must be stored as regular Git blobs for static-site deployments.
+*.gif -filter -diff -merge -text
+*.webp -filter -diff -merge -text
