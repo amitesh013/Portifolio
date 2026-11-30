@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">ARMS monogram</title>
+  <desc id="desc">A yellow, black, and crimson monogram for Amitesh Ram M S.</desc>
+  <rect width="64" height="64" rx="8" fill="#F5C542"/>
+  <path d="M0 0h64L0 64Z" fill="#151515"/>
+  <path d="M6 58 58 6" stroke="#A51F2B" stroke-width="3"/>
+  <text x="32" y="38" fill="#F5F0E5" font-family="Arial Narrow,Impact,sans-serif" font-size="19" font-weight="900" text-anchor="middle">ARMS</text>
+</svg>
