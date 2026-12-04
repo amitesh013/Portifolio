@@ -398,15 +398,6 @@ export default function App() {
                 GitHub <span aria-hidden="true">↗</span>
               </a>
             </div>
-            <div className="contact-details">
-              <a href={`mailto:${profile.email}`}>{profile.email}</a>
-              <a href={profile.linkedin} target="_blank" rel="noreferrer">
-                linkedin.com/in/amitesh-ram-m-s-170758331
-              </a>
-              <a href={profile.github} target="_blank" rel="noreferrer">
-                github.com/amitesh013
-              </a>
-            </div>
           </div>
           <img
             className="contact-wave-art"
