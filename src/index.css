@@ -2379,6 +2379,10 @@
   background: #0d304b;
 }
 
+.experience-logo-2 {
+  background-color: #fff;
+}
+
 .experience-panel:nth-child(2),
 .experience-panel:nth-child(3) {
   margin-left: 0;
@@ -2771,6 +2775,10 @@
 }
 
 @media (max-width: 560px) {
+  .crew-section .section-shell {
+    width: min(calc(100% - 1.4rem), calc(100vw - 2rem));
+  }
+
   .brand-monogram {
     width: 34px;
     height: 34px;
@@ -2810,7 +2818,30 @@
   }
 
   .experience-panel {
-    grid-template-columns: 1fr;
+    min-height: 0;
+    padding: 1.5rem 0;
+    gap: 1.25rem;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .experience-panel > div:last-child {
+    min-width: 0;
+  }
+
+  .experience-panel h3 {
+    font-size: clamp(1.75rem, 8vw, 2.4rem);
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+
+  .experience-org,
+  .experience-period {
+    overflow-wrap: anywhere;
+  }
+
+  .experience-portrait {
+    width: clamp(112px, 38vw, 150px);
+    justify-self: center;
   }
 
   .voyage-visual {
@@ -2831,26 +2862,64 @@
   }
 
   .final-section {
-    min-height: 900px;
+    display: flex;
+    min-height: 100svh;
+    align-items: center;
+    flex-direction: column;
+    padding: 3rem 0 1.25rem;
     background:
       linear-gradient(180deg, rgba(245, 197, 66, 0.94) 0 66%, transparent 66%),
       var(--ocean);
   }
 
   .final-copy {
-    padding: 5rem 0.7rem 15rem;
+    order: 0;
+    width: min(calc(100% - 2rem), 30rem);
+    margin: 0 auto;
+    padding: 1rem 0 0;
+    text-align: center;
   }
 
   .final-copy h2 {
-    font-size: clamp(4.7rem, 23vw, 7rem);
+    max-width: 100%;
+    font-size: clamp(3rem, 12vw, 4rem);
+    line-height: 1;
+    overflow-wrap: anywhere;
+  }
+
+  .final-copy > p:not(.hero-overline) {
+    margin: 1.25rem auto 0;
+  }
+
+  .contact-actions {
+    width: min(100%, 22rem);
+    margin: 1.5rem auto 0;
+  }
+
+  .contact-details {
+    justify-items: center;
+    margin-top: 1.25rem;
+  }
+
+  .contact-details a {
+    text-align: center;
+  }
+
+  .contact-mark {
+    position: relative;
+    order: 1;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    width: clamp(120px, 40vw, 150px);
+    margin: 1.5rem auto 1rem;
+    transform: none;
   }
 
   .final-emblem {
     top: auto;
-    right: 50%;
-    bottom: 5rem;
-    width: 150px;
-    transform: translateX(50%);
+    right: auto;
+    bottom: auto;
   }
 
   .contact-actions {
@@ -2866,7 +2935,20 @@
     overflow-wrap: anywhere;
   }
 
+  .record-board .record-wide:last-child {
+    width: calc(100% + 1rem);
+    max-width: none;
+    min-height: 0;
+    height: auto;
+    justify-self: center;
+  }
+
   .copyright {
+    position: relative;
+    order: 2;
+    inset: auto;
+    width: calc(100% - 2rem);
+    margin: 0 auto;
     align-items: center;
     flex-direction: column;
     gap: 0.25rem;
