@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Amitesh Ram — Grand Line of Technology</title>
+  <desc id="desc">An original ocean-blue developer banner with a sunset, sailing ship, and custom pirate emblem.</desc>
+  <defs>
+    <pattern id="waves" width="80" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 11Q20 0 40 11t40 0" fill="none" stroke="#62C6D9" stroke-width="2" opacity=".23"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" fill="#071D33"/>
+  <circle cx="1000" cy="112" r="105" fill="#F5C542"/>
+  <path d="M0 245Q140 205 280 245t280 0t280 0t360 0v115H0Z" fill="#16597A"/>
+  <path d="M0 286Q140 246 280 286t280 0t280 0t360 0v74H0Z" fill="#0D263D"/>
+  <rect y="215" width="1200" height="145" fill="url(#waves)"/>
+  <g transform="translate(890 102)" fill="#151515">
+    <path d="M0 116h190l-28 30H30Z"/>
+    <path d="M90 0h8v118h-8z"/>
+    <path d="M102 10c42 9 70 35 80 80h-80Z" fill="#F4F0E7" stroke="#151515" stroke-width="5"/>
+    <path d="M85 27C53 35 30 56 15 89h70Z" fill="#E8D6AE" stroke="#151515" stroke-width="5"/>
+    <path d="M102 18c19 4 34 10 47 20l-47 5Z" fill="#A51F2B"/>
+  </g>
+  <g transform="translate(56 42)">
+    <path d="M0 0h116l-11 16 15 15-15 16 13 16-16 15 10 18H0Z" fill="#0D263D" stroke="#F5C542" stroke-width="4"/>
+    <path d="m22 75 72-62M20 15l76 68" fill="none" stroke="#E8D6AE" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="59" cy="43" r="28" fill="#F4F0E7" stroke="#151515" stroke-width="4"/>
+    <circle cx="48" cy="43" r="6" fill="#151515"/><circle cx="70" cy="43" r="6" fill="#151515"/>
+    <path d="M43 69h33v17h-8v-9h-7v9h-7v-9h-11Z" fill="#D7C69F"/>
+    <path d="M34 28c2-21 11-29 25-29 13 0 23 9 25 30Z" fill="#F5C542"/>
+    <path d="M35 18h47v9H35Z" fill="#A51F2B"/>
+    <path d="M15 28c28-10 71-7 91 5-19 11-69 12-92 2Z" fill="#F5C542" stroke="#151515" stroke-width="3"/>
+  </g>
+  <text x="205" y="108" fill="#62C6D9" font-family="'IBM Plex Mono',monospace" font-size="15" font-weight="600" letter-spacing="4">EXPLORING THE GRAND LINE OF TECHNOLOGY</text>
+  <text x="202" y="230" fill="#F4F0E7" font-family="'Arial Narrow',Impact,sans-serif" font-size="118" font-weight="900" letter-spacing="2">AMITESH RAM</text>
+  <text x="207" y="276" fill="#F5C542" font-family="'IBM Plex Mono',monospace" font-size="18" font-weight="600" letter-spacing="3">DATA SCIENCE · AI/ML · FULL-STACK DEVELOPMENT</text>
+</svg>

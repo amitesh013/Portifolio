@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-labelledby="title desc">
+  <title id="title">Nautical route divider</title>
+  <desc id="desc">A restrained ocean-blue navigation line with a gold compass point.</desc>
+  <path d="M0 28h470" stroke="#0D263D" stroke-width="2"/>
+  <path d="M730 28h470" stroke="#0D263D" stroke-width="2"/>
+  <path d="M480 28c45-27 77 27 120 0s76 27 120 0" fill="none" stroke="#62C6D9" stroke-width="3"/>
+  <circle cx="600" cy="28" r="12" fill="#F5C542" stroke="#071D33" stroke-width="3"/>
+  <path d="m600 11 5 12 12 5-12 5-5 12-5-12-12-5 12-5Z" fill="#A51F2B"/>
+</svg>

@@ -767,49 +767,19 @@
 }
 
 .experience-portrait {
-  position: relative;
   display: grid;
-  height: 190px;
+  width: min(100%, 190px);
+  aspect-ratio: 1;
   place-items: center;
-  overflow: hidden;
-  border: 1px solid rgba(245, 197, 66, 0.4);
-  background: var(--navy);
-  clip-path: polygon(0 0, 92% 0, 100% 18%, 100% 100%, 8% 100%, 0 82%);
-}
-
-.experience-portrait svg {
-  width: 125px;
-  color: var(--gold);
-  opacity: 0.92;
+  border: 1px solid rgba(98, 198, 217, 0.22);
+  background: #0d304b;
 }
 
 .experience-portrait img {
   width: 100%;
   height: 100%;
   object-fit: contain;
-}
-
-.experience-logo-2 {
-  background: #fff;
-}
-
-.experience-portrait svg path,
-.experience-portrait svg circle {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 4;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.experience-portrait span {
-  position: absolute;
-  right: 0.7rem;
-  bottom: 0.4rem;
-  color: var(--cyan);
-  font: 500 0.58rem var(--mono);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  object-position: center;
 }
 
 .chapter-label,
@@ -1707,7 +1677,7 @@
   }
 
   .experience-portrait {
-    height: 145px;
+    width: min(100%, 190px);
   }
 
   .crew-roster {
@@ -2406,9 +2376,7 @@
 
 .experience-portrait {
   border-color: var(--gold);
-  background:
-    linear-gradient(145deg, rgba(245, 197, 66, 0.14), transparent 58%),
-    #0d304b;
+  background: #0d304b;
 }
 
 .experience-panel:nth-child(2),

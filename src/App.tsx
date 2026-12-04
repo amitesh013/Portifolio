@@ -39,7 +39,7 @@ function SectionIntro({
   )
 }
 
-function ProfessionalGlyph({ role, index }: { role: string; index: number }) {
+function ProfessionalGlyph({ index }: { index: number }) {
   const logos = [
     { src: "/profile-assets/placexp-logo.webp", alt: "PlaceXP logo" },
     { src: "/profile-assets/android-club-logo.webp", alt: "Android Club VIT Chennai logo" },
@@ -52,7 +52,6 @@ function ProfessionalGlyph({ role, index }: { role: string; index: number }) {
       className={`experience-logo experience-logo-${index}`}
       src={logo.src}
       alt={logo.alt}
-      title={role}
     />
   )
 }
@@ -210,11 +209,7 @@ export default function App() {
               {experiences.map((experience, index) => (
                 <article key={experience.role} className="experience-panel">
                   <div className="experience-portrait">
-                    <ProfessionalGlyph
-                      role={experience.archetype}
-                      index={index}
-                    />
-                    <span>{experience.archetype}</span>
+                    <ProfessionalGlyph index={index} />
                   </div>
                   <div>
                     <p className="chapter-label">

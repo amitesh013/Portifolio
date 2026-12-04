@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">The adventure continues</title>
+  <desc id="desc">A sunset ocean footer inviting visitors to follow Amitesh’s GitHub voyage.</desc>
+  <rect width="1200" height="240" fill="#071D33"/>
+  <circle cx="1040" cy="126" r="92" fill="#F5C542"/>
+  <path d="M0 174Q150 135 300 174t300 0t300 0t300 0v66H0Z" fill="#16597A"/>
+  <path d="M0 204Q150 168 300 204t300 0t300 0t300 0v36H0Z" fill="#0D263D"/>
+  <text x="70" y="96" fill="#62C6D9" font-family="'IBM Plex Mono',monospace" font-size="14" font-weight="600" letter-spacing="4">NEXT VOYAGE · 次の冒険へ</text>
+  <text x="66" y="164" fill="#F4F0E7" font-family="'Arial Narrow',Impact,sans-serif" font-size="64" font-weight="900">THE ADVENTURE NEVER ENDS.</text>
+  <text x="70" y="200" fill="#E8D6AE" font-family="Arial,sans-serif" font-size="17">Follow the build log on GitHub →</text>
+</svg>
